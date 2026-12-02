@@ -1,0 +1,47 @@
+{
+  "name": "n8n-nodes-ecom",
+  "version": "1.0.0",
+  "description": "n8n community node for Shopify, WooCommerce, Magento, Store Leads, and Meta Ad Library via Apify.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "apify",
+    "ecommerce",
+    "shopify",
+    "store-leads",
+    "mercadolibre",
+    "woocommerce"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jvondev/n8n-nodes-ecom.git"
+  },
+  "homepage": "https://github.com/jvondev/n8n-nodes-ecom#readme",
+  "type": "commonjs",
+  "main": "dist/nodes/JvonEcom/JvonEcom.node.js",
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').copyFileSync('src/nodes/JvonEcom/ecom.svg','dist/nodes/JvonEcom/ecom.svg')\"",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx tests/unit.test.ts"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/JvonApifyApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/JvonEcom/JvonEcom.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
